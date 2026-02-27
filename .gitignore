@@ -1,0 +1,33 @@
+# Some mac OS and VS Code related ignores
+.DS_Store
+/.vscode
+
+# Some Python related ignores
+__pycache__
+*.egg-info
+
+# Build related ignores
+/build
+/docs
+/src/adlmutilities/*.c
+/src/adlmutilities/*.so
+/poetry.lock
+
+# Other
+/tmp_*
+/log.*
+/*.toml
+/bashrc_*
+/theTree*
+/docker_container_info*
+/tmp
+
+# Documentation ignores
+PythonUtilities*.rst
+modules.rst
+
+# Temporary ignores (delete later)
+src_old
+inDevelopment
+check_package
+/dist/*/_files/*.so
