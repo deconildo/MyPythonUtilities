@@ -162,8 +162,6 @@ may redistribute files.
 
 André Da Luz Moreira
 
-andre.luzmoreira@gmail.com
-
 ## Acknowledgments:
 
 In the years I worked at Linköping University, I have received support from many of my colleagues, and lots of what is included here is a result of conversations and feedback from these people.
